@@ -183,7 +183,7 @@ export default function ChatPage() {
 
       const response =
         await fetch(
-          "http://localhost:5001/api/upload",
+  `${process.env.NEXT_PUBLIC_API_URL}/api/upload`,
           {
             method: "POST",
             body: formData,
